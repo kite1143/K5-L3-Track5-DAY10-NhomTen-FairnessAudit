@@ -8,10 +8,10 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 
 | Vai | Thước đo | Lý do |
 |---|---|---|
-| Ứng viên ở tỉnh lân cận | … | … |
-| Trưởng phòng tuyển dụng | … | … |
-| Pháp chế | … | … |
-| Giám đốc vận hành | … | … |
+| Ứng viên ở tỉnh lân cận | EO | Quyết định là hỗ trợ cơ hội việc làm, và người chịu thiệt khi mô hình sai là ứng viên đủ điều kiện bị từ chối oan, nên cần TPR ngang nhau giữa các khu vực. |
+| Trưởng phòng tuyển dụng | PP | Họ muốn người được mô hình duyệt thật sự lái tốt, nên quan tâm tỷ lệ người được duyệt mà đạt yêu cầu ở mọi nhóm; sai ở đây là tốn chi phí đào tạo và rủi ro vận hành. |
+| Pháp chế | DI | Luật và quy tắc bốn phần năm đo trên tỷ lệ duyệt giữa các nhóm, không cần nhãn lịch sử vốn có thể thiên lệch, nên DI là thước dễ chứng minh khi bị khiếu nại. |
+| Giám đốc vận hành | EOdds | Họ chịu cả hai loại lỗi: từ chối nhầm người giỏi làm thiếu tài xế, duyệt nhầm người kém làm tăng sự cố, nên cần cả TPR và FPR cân bằng giữa các nhóm. |
 
 ## 1 · Giao thoa
 

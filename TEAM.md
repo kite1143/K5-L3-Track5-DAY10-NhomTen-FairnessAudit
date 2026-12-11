@@ -29,7 +29,9 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @PhiHoangNamRaymond
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Tính tay tỷ lệ duyệt và TPR theo giới tính trên 20 ứng viên; viết kiem-dinh.md (chọn DI ngưỡng 0.80, so sánh v1 và v2, đề xuất duyệt có điều kiện) và lab-10.md; điền Thẻ vai, bắt lỗi fairness theatre và kiểm định LLM ở Phần B; hoàn thiện checkpoint-2.md và mục công bằng trong Charter.
+- Điều học được: Cùng một mô hình có thể công bằng theo tỷ lệ duyệt nhưng không theo cơ hội (TPR), và bỏ cột nhạy cảm giúp DI đạt nhưng vẫn làm một số chỉ số khác xấu đi, nên phải báo cáo cả các số xấu.
+
+

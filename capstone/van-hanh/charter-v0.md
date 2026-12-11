@@ -91,6 +91,15 @@
 > - Ba nghĩa vụ ưu tiên nhất và hạn hoàn thành (ví dụ trước 2/12/2027 cho hệ thống thuộc Phụ lục III): <...>
 > - Khung quản lý dùng để tổ chức việc tuân thủ (NIST AI RMF, ISO/IEC 42001) và lý do chọn: <...>
 
+## Công bằng và minh bạch của mô hình
+
+- Hệ thống và chủ hệ thống: A10 DriverFast, chủ hệ thống là Trưởng phòng Tuyển dụng tài xế (chủ nghiệp vụ, không phải IT hay nhóm xây mô hình).
+- Chỉ số công bằng chính và ngưỡng: tỷ số tỷ lệ duyệt DI với ngưỡng 0.80 cho giới tính, nhóm tuổi và khu vực; theo dõi thêm EO và PP. Chọn DI vì nhãn lịch sử là quyết định cũ của nhân viên, có thể đã thiên lệch.
+- Kết quả kiểm định v2: DI giới tính 0.91, nhóm tuổi 0.95, khu vực 0.99 (v1 là 0.85, 0.78, 0.47); độ chính xác giảm từ 0.708 xuống 0.692. Biện pháp là bỏ các đặc trưng gioi_tinh, tuoi, hon_nhan, khu_vuc, thiet_bi.
+- Chỉ số còn chênh, không giấu: EO theo giới tính 0.12 và theo nhóm tuổi 0.16 (nhóm từ 50 tuổi chỉ có 40 người), PP theo khu vực tăng từ 0.01 lên 0.21, và ô Nữ × NOI_THANH có impact ratio 0.72 với khoảng tin cậy rộng.
+- Giải thích và khiếu nại: mỗi ứng viên bị từ chối nhận thư bằng lời thường nêu hai yếu tố chính và việc có thể làm để đổi kết quả, có kênh khiếu nại để nhân viên tuyển dụng xem xét lại trong 3 ngày làm việc; mô hình chỉ hỗ trợ, nhân viên tuyển dụng quyết định cuối.
+- Model card và nhịp rà lại: model card đủ 10 mục, có bản tóm tắt cho ứng viên; kiểm định công bằng độc lập lại hằng năm (hạn thẩm định lại 2027-10) và ngay khi đổi dữ liệu, nhãn hoặc đặc trưng.
+
 ## Bộ máy quản trị AI
 
 - Ủy ban Quản trị AI: Do Giám đốc Rủi ro (CRO) làm Chủ tịch, thành viên gồm đại diện lãnh đạo nghiệp vụ (COO, CPO), công nghệ (CTO), Pháp chế/DPO và Phòng Rủi ro AI; họp định kỳ mỗi tháng 1 phiên (và họp đột xuất khi có sự cố nghiêm trọng); kết nối với Hội đồng quản trị dữ liệu (Ngày 2) qua cơ chế chia sẻ sổ đăng ký, DPIA và các chỉ số chất lượng dữ liệu huấn luyện.

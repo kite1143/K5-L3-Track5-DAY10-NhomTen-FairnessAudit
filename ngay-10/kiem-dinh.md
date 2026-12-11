@@ -16,11 +16,11 @@
 
 ## 3. Giảm thiểu
 
-- Cách (BO_BIEN, TRONG_SO hoặc NGUONG_NHOM; nhiều cách nối bằng ;): …
-- Lệnh đã chạy: …
-- Chỉ số chính trước (v1) và sau (v2), theo từng nhóm: …
-- Độ chính xác v2: …
-- Đánh đổi: …
+- Cách (BO_BIEN, TRONG_SO hoặc NGUONG_NHOM; nhiều cách nối bằng ;): BO_BIEN
+- Lệnh đã chạy: python scripts/huan_luyen.py --ten v2 --cau-hinh ngay-10/dac-trung-v2.txt (sau đó python scripts/do_cong_bang.py --ten v2 --so-sanh v1)
+- Chỉ số chính trước (v1) và sau (v2), theo từng nhóm: DI giới tính 0.85 → 0.91; DI nhóm tuổi 0.78 → 0.95; DI khu vực 0.47 → 0.99. Sau giảm thiểu cả ba thuộc tính đều đạt ngưỡng 0.80. Bỏ khu_vuc, thiet_bi, tuoi, gioi_tinh, hon_nhan khỏi đặc trưng, còn diem_bai_test, so_vi_pham, nam_kinh_nghiem, loai_xe.
+- Độ chính xác v2: 0.692 (v1 là 0.708, giảm 0.016)
+- Đánh đổi: độ chính xác giảm 0.016, nhưng "chính xác" ở đây là khớp với quyết định cũ của nhân viên, vốn đã thiên lệch. Một số chỉ số xấu đi sau khi bỏ biến: EO theo nhóm tuổi tăng từ 0.03 lên 0.16 (TPR nhóm từ 50 tuổi 0.88, dưới 50 là 0.72; n chỉ 40 nên chưa chắc chắn); PP theo khu vực tăng từ 0.01 lên 0.21 (PPV tỉnh lân cận chỉ 0.54 so với 0.73 và 0.75 vì mô hình duyệt nhiều người ở đó hơn nhãn cũ, nhãn duyệt 0.38 còn tỷ lệ duyệt 0.55); với nữ (n = 122), FPR tăng từ 0.33 lên 0.41 và PPV giảm từ 0.63 xuống 0.58. EO theo giới tính vẫn 0.12 và EO theo nhóm tuổi 0.16 đều vượt 0.10, nên chưa thể coi v2 đã công bằng ở mọi thước đo. Nhóm không giấu các số này: DI chỉ là một thước đo, và bỏ biến chưa chắc loại được biến đại diện còn lại như nam_kinh_nghiem.
 
 ## 4. Giải thích
 

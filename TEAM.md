@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 10
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm** NhomTen
+- **Lớp** Track5-L3
 - **Nhóm đọc chéo Checkpoint 2 của chúng tôi**
 
 ## Thành viên
@@ -10,8 +10,8 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | kite1143 | Nguyễn Tuấn Kiệt | 2A202603417 | |
+| 2 | PhiHoangNamRaymond | Phí Hoàng Nam | 2A202603435 | |
 
 ## Vai trong ba chu trình và Lab 10
 

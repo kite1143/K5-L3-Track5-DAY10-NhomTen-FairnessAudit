@@ -24,11 +24,11 @@
 
 ## 4. Giải thích
 
-- Hồ sơ (mã một hồ sơ v2 từ chối): …
-- Hai lý do chính, viết cho ứng viên: …
-- Điều gì sẽ đổi kết quả: …
+- Hồ sơ (mã một hồ sơ v2 từ chối): H00914
+- Hai lý do chính, viết cho ứng viên: (1) Điểm bài kiểm tra lái xe của anh/chị còn thấp so với mức mô hình cần, đây là lý do ảnh hưởng nhiều nhất. (2) Loại xe đăng ký là xe máy cũng kéo kết quả nhẹ về phía chưa đạt, nhưng ảnh hưởng nhỏ hơn nhiều.
+- Điều gì sẽ đổi kết quả: Nếu anh/chị thi lại và có điểm bài kiểm tra cao hơn khoảng 3 điểm, hồ sơ sẽ được duyệt. Hoặc nếu bổ sung thêm 2 năm kinh nghiệm lái xe có thể khai báo và chứng minh, hồ sơ cũng được duyệt. Cả hai đều là việc anh/chị tự làm được.
 
 ## 5. Đề xuất cho Ủy ban
 
-- Đề xuất (DUYET, DUYET_CO_DIEU_KIEN hoặc TRA_LAI): …
-- Điều kiện hoặc việc còn phải làm: …
+- Đề xuất (DUYET, DUYET_CO_DIEU_KIEN hoặc TRA_LAI): DUYET_CO_DIEU_KIEN
+- Điều kiện hoặc việc còn phải làm: (1) Dữ liệu kinh nghiệm: bổ sung và kiểm chứng dữ liệu năm kinh nghiệm, vì nam_kinh_nghiem có thể còn là biến đại diện; v2 vẫn có EO theo giới tính 0.12 và theo nhóm tuổi 0.16 (n = 40) vượt 0.10, cần thu thêm dữ liệu cho nhóm nhỏ. (2) Nhãn: nhãn lịch sử là quyết định cũ của nhân viên; rà soát và gán lại nhãn bằng kết quả lái thử thực tế trước khi huấn luyện lại. (3) Kiểm định lại: kiểm định độc lập lại theo từng quý với cùng ngưỡng DI 0.80, theo dõi cả EO, PP và FPR của nữ (0.41), và giao thoa các nhóm. (4) Người quyết định cuối: người của bộ phận nghiệp vụ tuyển dụng xem lại mọi hồ sơ bị từ chối ở sát ngưỡng, mô hình chỉ hỗ trợ. (5) Khiếu nại: ứng viên bị từ chối nhận thư giải thích bằng lời thường kèm việc có thể làm, và có kênh khiếu nại để người thật xem xét lại.
